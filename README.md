@@ -57,3 +57,8 @@ References
 - Qian et al. (2024). Rapid single-particle chemical imaging of nanoplastics by SRS microscopy. PNAS.
 - NSF — Standards for Water Treatment Systems
 - FDA — Bottled Water Safety
+## Mathematical Model and Technical Documentation
+
+The mathematical derivation and Python-based computational model provide the theoretical foundation for estimating microplastic filtration efficiency.
+
+[View the Mathematical Proof and Computational Model](https://2dfiltersystems.github.io/Microplastics-Filtration/MPCalcProof.html)
